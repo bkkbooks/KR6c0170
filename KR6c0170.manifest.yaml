@@ -1,0 +1,63 @@
+canonical_identifier: bkk:krp/KR6c0170/v1
+canonical_location: https://kanripo.org/bkk/KR6c0170/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 般若心經發隱
+  identifiers:
+    alt_id:
+    - X26n0551
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X26/X26n0551.xml
+    old_id: X26n0551
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6c0170_000.yaml, hash: 'sha256:9f60e18201ef407dbcb4331451d726e1b4b0e9a7c6c2414da647e3984fa44653'}
+  - {seq: 1, filename: KR6c0170_001.yaml, hash: 'sha256:ca8f3b2d350b129583b2bca279c83f62ad5193b19c5f0cce239be99689a3daaf'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6c0170_000.markers.yaml, hash: 'sha256:d6723c9fb509c6062d7ef588f935269889c7a96c15e0c82be1aee4cdf8a7d1bb'}
+  - {seq: 1, role: markers, filename: assets/KR6c0170_001.markers.yaml, hash: 'sha256:7cc2ff9406d627c98b235f37a067a078f4564ef57aa82bfaaa66d79733f14a77'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6c0170_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 551-A 般若波羅蜜多心經發隱序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6c0170_X_000-mulu-2
+    span:
+    - front
+    - 374
+    - 374
+  label: 般若波羅蜜多心經發隱
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6c0170_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 5048
+  label: 般若波羅蜜多心經發隱
+  type: juan
+  level: 1
+hash: sha256:f9064b01bfb010123a678743b6a3f89730d30623ddef9b64c08f022ee2f8a820
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
