@@ -21,17 +21,17 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6c0170_000.yaml, hash: 'sha256:1a6c7dc7d923ad26dc4d101a1b3e43cf098e3cecb0cbf3330a32fd0ffbb9ccb2'}
+  - {seq: 0, filename: KR6c0170_000.yaml, hash: 'sha256:5c6e69ae95820c9a109e54b14a7bea8d0c187c79f6a5c1d7ca8c3a58a6bd7d2d'}
   - {seq: 1, filename: KR6c0170_001.yaml, hash: 'sha256:8d7e0b2ba44fd1a5b64d703857bc2239b255dc1fe2879f5b1a806d97bd1e7871'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6c0170_000.markers.yaml, hash: 'sha256:e4a8570f013f55703134ca103649f43bf5501779603341e1a174356dcb98f7be'}
+  - {seq: 0, role: markers, filename: assets/KR6c0170_000.markers.yaml, hash: 'sha256:07873e21eeb8fe593b75c3951876b36b8c872cdeab0172336e5365b288f9b8bf'}
   - {seq: 1, role: markers, filename: assets/KR6c0170_001.markers.yaml, hash: 'sha256:55319f5ec727dcffc21f13931b25d70bb0c8dffa698539cb4d5ff155df069179'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6c0170_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 551-A 般若波羅蜜多心經發隱序
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6c0170_X_000-mulu-2
     span:
-    - front
+    - body
     - 374
     - 374
   label: 般若波羅蜜多心經發隱
@@ -57,7 +57,7 @@ table_of_contents:
   label: 般若波羅蜜多心經發隱
   type: juan
   level: 1
-hash: sha256:a1c79e049f9cc1873461800287b9ffd92e75eb82541de0469e8bd1b889e2daf0
+hash: sha256:78bf8aa883d858c93877299709550f71c4631e2f4fcb6876414c9907c6d0a4dd
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
